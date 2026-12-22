@@ -1,7 +1,7 @@
 {
   "name": "onlineprinters",
   "displayName": "Onlineprinters",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find and configure Onlineprinters print products, see the shop list price and estimated delivery date, check whether your print file fits, and get a link to order in the shop or a cart link that puts the product into the shop basket. After you connect your Onlineprinters customer account, see your own orders, invoices and quotes.",
   "author": {
     "name": "Onlineprinters GmbH",
@@ -17,7 +17,7 @@
     "plakate",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.onlineprinters.org/c/faq/ai-plugins/ai-plugin-claude",
   "supportUrl": "https://www.onlineprinters.org/c/faq/ai-plugins/ai-plugin-claude",
   "privacyPolicyUrl": "https://www.onlineprinters.org/c/about-us/legal-information/ai-connector/privacy-ai-connector",
