@@ -1,8 +1,8 @@
 {
   "name": "onlineprinters",
   "displayName": "Onlineprinters",
-  "version": "1.1.1",
-  "description": "Find and configure Onlineprinters print products, see the shop list price and estimated delivery date, check whether your print file fits, and get a link to order in the shop or a cart link that puts the product into the shop basket. After you connect your Onlineprinters customer account, see your own orders, invoices and quotes.",
+  "version": "1.1.2",
+  "description": "Find and configure Onlineprinters print products, see the shop list price and estimated delivery date, check whether your print file fits, and get a link to order in the shop or a cart link that puts the product into the shop basket. After you connect your Onlineprinters customer account, see your own orders, invoices and quotes, and, if your account has its own price conditions, your own price next to the list price.",
   "author": {
     "name": "Onlineprinters GmbH",
     "url": "https://www.onlineprinters.de"
